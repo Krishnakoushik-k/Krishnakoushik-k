@@ -3,7 +3,6 @@
 - 🌱 I’m currently learning java.
 - 💞️ I’m looking to collaborate on anything related to tech.
 - 📫 How to reach me yadamakantikrishnakoushik@gmail.com
-- 😄 Pronouns: He
 - ⚡ Fun fact: There is nothing.
 
 <!---
